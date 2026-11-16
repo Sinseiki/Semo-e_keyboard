@@ -75,7 +75,7 @@
 			<Key at="0x67" value="q=T ? q : 0, q ? H3|EU : T&lt;=1 ? H2|R_ : H2|_R"/>
 			<Key at="0x68" value="q=T ? q : 1, q ? H3|H_ : H2|O_"/>
 			<Key at="0x69" value="q=T ? q : 1, q ? H3|D_ : T!=2 ? H2|YEO : H3|_BS"/>
-			<Key at="0x6A" value="q=T ? q : 1, q ? H3|Q_ : T!=2 || E==43 ? H2|EU : H3|_NH"/>
+			<Key at="0x6A" value="q=T ? q : 1, q ? H3|Q_ : T!=2 || E==73 ? H2|EU : H3|_NH"/>
 			<Key at="0x6B" value="q=T ? q : 1, q ? H3|G_ : T!=2 || E==21 ? H2|A_ : H3|_RG"/>
 			<Key at="0x6C" value="q=T ? q : 1, q ? H3|J_ : T!=2 || E==21 || E==43 || E==64 ? H2|I_ : H2|_GG"/>
 			<Key at="0x6D" value="q=T ? q : 1, q ? H3|R_ : H2|E_"/>
